@@ -32,7 +32,7 @@ I'm a developer who enjoys building practical software, exploring how systems wo
 
 - Focused on Python development and automation.
 - Interested in backend engineering and API development.
-- Exploring networking, databases and software architecture.
+- Exploring Cybersecurity.
 - Building projects to learn through practical experience.
 - Always experimenting with new technologies.
 
