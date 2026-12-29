@@ -122,7 +122,7 @@ I'm a developer who enjoys building practical software, exploring how systems wo
 
 ---
 
-## `$ connect`
+## `connect with us!`
 
 <p align="center">
   <a href="https://github.com/t1ue">
