@@ -26,7 +26,7 @@
 
 ---
 
-## `$ whoami`
+## `About`
 
 I'm a developer who enjoys building practical software, exploring how systems work, and turning ideas into functional projects.
 
@@ -40,14 +40,14 @@ I'm a developer who enjoys building practical software, exploring how systems wo
 
 ---
 
-## `$ tech-stack`
+## `stack`
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,fastapi,html,css,js,mongodb,git,github,vscode,linux&theme=dark" />
 </p>
 ---
 
-## `$ featured-projects`
+## `top pick projects`
 
 <p align="center">
   <a href="https://github.com/t1ue/Yamraj">
@@ -69,7 +69,7 @@ I'm a developer who enjoys building practical software, exploring how systems wo
 
 
 
-## `$ github-statistics`
+## `statistics`
 
 <p align="center">
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=t1ue&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" />
@@ -78,7 +78,7 @@ I'm a developer who enjoys building practical software, exploring how systems wo
 
 ---
 
-## `$ contribution-streak`
+## `streak`
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=t1ue&theme=tokyonight&hide_border=true" />
@@ -86,7 +86,7 @@ I'm a developer who enjoys building practical software, exploring how systems wo
 
 ---
 
-## `$ activity-graph`
+## `contribution graph`
 
 <p align="center">
   <img
@@ -98,8 +98,6 @@ I'm a developer who enjoys building practical software, exploring how systems wo
 
 ---
 
-## `$ github-trophies`
-
 <p align="center">
   <img
     src="https://trophy.ryglcloud.net/?username=t1ue&theme=tokyonight&no-frame=true&no-bg=true&column=6"
@@ -109,8 +107,6 @@ I'm a developer who enjoys building practical software, exploring how systems wo
 </p>
 
 ---
-
-## `$ contribution-snake`
 
 <p align="center">
   <picture>
