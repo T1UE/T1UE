@@ -5,7 +5,7 @@
 
 <h1 align="center">T1UE - Tier 1 User Experiences</h1>
 
-<h3 align="center">Developer & Builder</h3>
+<h3 align="center">Developer & Cybersecurity Enthusiast</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Python+Developer;Automation+%26+Backend+Engineering;Building+Tools+That+Solve+Problems;Learning.+Building.+Improving." alt="Typing SVG" />
